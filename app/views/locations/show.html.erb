@@ -5,11 +5,19 @@
   keywords: @location.meta_keywords
 ) %>
 
-<% breadcrumbs(
-  { label: "Home", url: site_url },
-  { label: @location.hub_label, url: site_url(@location.hub_url_path) },
-  { label: @location.city, url: site_url(@location.path) }
-) %>
+<%
+  breadcrumb_trail = [
+    { label: "Home", url: site_url },
+    { label: @location.hub_label, url: site_url(@location.hub_url_path) }
+  ]
+  if @location.respond_to?(:parent_city_page) && @location.parent_city_page
+    breadcrumb_trail << { label: @location.parent_city_page.city, url: site_url(@location.parent_city_page.path) }
+    breadcrumb_trail << { label: @location.h1, url: site_url(@location.path) }
+  else
+    breadcrumb_trail << { label: @location.city, url: site_url(@location.path) }
+  end
+  breadcrumbs(*breadcrumb_trail)
+%>
 
 <% content_for :structured_data do %>
   <%= json_ld_script(location_schema(@location)) %>
@@ -31,8 +39,11 @@
       <p class="page-lead"><%= @location.intro %></p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#contact"><%= @location.cta_text %> <span aria-hidden="true">→</span></a>
-        <%= link_to @location.hub_label, @location.hub_url_path, class: "btn btn-ghost-light" %>
-        <%= link_to "Portfolio", portfolio_path, class: "btn btn-ghost-light" %>
+        <% if @location.respond_to?(:parent_city_page) && @location.parent_city_page %>
+          <%= link_to "Web development in #{@location.city}", @location.parent_city_page.path, class: "btn btn-ghost-light" %>
+        <% else %>
+          <%= link_to @location.hub_label, @location.hub_url_path, class: "btn btn-ghost-light" %>
+        <% end %>
       </div>
     </div>
   </section>
@@ -130,7 +141,23 @@
     </section>
   <% end %>
 
-  <% if @location.related_cities.any? %>
+  <% if @location.respond_to?(:industry?) && @location.industry? && @location.related_cities.any? %>
+    <section class="section">
+      <div class="container">
+        <div class="section-head compact reveal">
+          <div><div class="eyebrow"><span></span> Other cities</div><h2><%= @location.related_cities_heading %>.</h2></div>
+        </div>
+        <ul class="service-area-links reveal">
+          <% @location.related_cities.each do |city_page| %>
+            <li>
+              <%= link_to city_page.h1, city_page.path %>
+            </li>
+          <% end %>
+          <li><%= link_to "Web development company in #{@location.city}", @location.parent_city_page.path if @location.parent_city_page %></li>
+        </ul>
+      </div>
+    </section>
+  <% elsif @location.related_cities.any? %>
     <section class="section">
       <div class="container">
         <div class="section-head compact reveal">
@@ -142,6 +169,11 @@
               <%= link_to "#{@location.hub_label} in #{city_page.city}", city_page.path %>
             </li>
           <% end %>
+          <% LocalIndustryPage.for_city(@location.slug).each do |industry_page| %>
+            <li>
+              <%= link_to industry_page.h1, industry_page.path %>
+            </li>
+          <% end if @location.web? %>
           <% if @location.interior? %>
             <li><%= link_to "Interior Design in Delhi NCR", interior_design_path %></li>
           <% else %>

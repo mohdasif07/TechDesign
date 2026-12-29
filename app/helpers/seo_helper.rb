@@ -88,7 +88,13 @@ module SeoHelper
           "name" => location.state
         }
       },
-      "serviceType" => location.interior? ? "Interior Design" : "Web Development"
+      "serviceType" => if location.interior?
+                         "Interior Design"
+                       elsif location.respond_to?(:industry?) && location.industry?
+                         location.schema_service_type
+                       else
+                         "Web Development"
+                       end
     }
   end
 
