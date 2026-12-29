@@ -80,5 +80,8 @@ Rails.application.configure do
   # Enable DNS rebinding protection and other `Host` header attacks.
   config.hosts << /.*\.onrender\.com/
   config.hosts << /.*\.fly\.dev/
-  config.hosts << ENV["APP_HOST"] if ENV["APP_HOST"].present?
+  if (app_host = ENV["APP_HOST"]).present?
+    config.hosts << app_host
+    config.hosts << "www.#{app_host}"
+  end
 end
