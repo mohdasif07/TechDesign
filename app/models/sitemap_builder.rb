@@ -1,7 +1,7 @@
 class SitemapBuilder
   class << self
     def urls
-      static_pages + tool_pages + service_pages + location_pages + portfolio_pages + blog_pages
+      static_pages + tool_pages + service_pages + location_pages + local_industry_pages + portfolio_pages + blog_pages
     end
 
     private
@@ -38,6 +38,12 @@ class SitemapBuilder
     def location_pages
       LocationPage.all.map do |page|
         entry(page.path, changefreq: "monthly", priority: "0.82", lastmod: today)
+      end
+    end
+
+    def local_industry_pages
+      LocalIndustryPage.all.map do |page|
+        entry(page.path, changefreq: "monthly", priority: "0.81", lastmod: today)
       end
     end
 

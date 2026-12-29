@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>ARQVEXA — Business Card Mockup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #121836;
+      --panel: #0c1024;
+      --text: #f7f7f2;
+      --muted: #a7adbd;
+      --cyan: #00d9ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      background: radial-gradient(ellipse at 20% 0%, #1a2850 0%, var(--bg) 55%);
+      color: var(--text);
+      padding: 2.5rem 1.5rem 3rem;
+    }
+    h1 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin: 0 0 0.35rem;
+    }
+    .sub {
+      color: var(--muted);
+      margin: 0 0 2rem;
+      max-width: 42rem;
+      line-height: 1.55;
+    }
+    .specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      margin-bottom: 2.5rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    .specs strong { color: var(--cyan); font-weight: 600; }
+    section { margin-bottom: 3rem; }
+    section h2 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--cyan);
+      margin: 0 0 1rem;
+    }
+    .card-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+    .card-item {
+      background: var(--panel);
+      border: 1px solid rgba(247, 247, 242, 0.08);
+      border-radius: 12px;
+      padding: 1.25rem;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+    }
+    .card-item p {
+      margin: 0 0 0.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .card-item img,
+    .card-item object {
+      display: block;
+      width: min(100%, 560px);
+      height: auto;
+      border-radius: 4px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+    .stack {
+      perspective: 1200px;
+      max-width: 620px;
+    }
+    .stack-inner {
+      display: grid;
+      gap: 1rem;
+    }
+    .stack .card-item:nth-child(1) img { transform: rotate(-1.5deg); }
+    .stack .card-item:nth-child(2) img { transform: rotate(1deg); margin-left: 1.5rem; }
+    .print-note {
+      margin-top: 2rem;
+      padding: 1rem 1.25rem;
+      border-left: 3px solid var(--cyan);
+      background: rgba(0, 217, 255, 0.06);
+      font-size: 0.875rem;
+      line-height: 1.6;
+      max-width: 52rem;
+    }
+    .print-note code {
+      font-size: 0.8em;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+    }
+    .qr-test {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .qr-test figure {
+      margin: 0;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .qr-test img {
+      width: 120px;
+      height: 120px;
+      background: #fff;
+      padding: 6px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>ARQVEXA Business Card</h1>
+  <p class="sub">Print-ready double-sided visiting card — IT Development (Side 1) and Interior Design (Side 2). Open this file locally after running <code>python3 build_cards.py</code>.</p>
+
+  <div class="specs">
+    <span><strong>Size</strong> 3.5 × 2 in (89 × 51 mm), landscape</span>
+    <span><strong>Bleed</strong> 3 mm (canvas 95 × 57 mm)</span>
+    <span><strong>Files</strong> <code>print/*-print.svg</code> for press · <code>*-development.svg</code> includes trim guides</span>
+  </div>
+
+  <section aria-labelledby="sides-heading">
+    <h2 id="sides-heading">Front &amp; back (separate sides)</h2>
+    <div class="card-wrap">
+      <div class="card-item">
+        <p><strong>Side 1 — IT Development</strong> · Dark navy, electric blue accents · Mohd Asif (left) · WhatsApp QR (right)</p>
+        <img src="print/side-1-it-development.svg" width="560" height="337" alt="ARQVEXA business card side 1 IT Development"/>
+      </div>
+      <div class="card-item">
+        <p><strong>Side 2 — Interior Design</strong> · Ivory &amp; gold · Interior visual (left) · Shalu (right) · WhatsApp QR</p>
+        <img src="print/side-2-interior-design.svg" width="560" height="337" alt="ARQVEXA business card side 2 Interior Design"/>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="mockup-heading">
+    <h2 id="mockup-heading">Realistic stack mockup</h2>
+    <div class="stack">
+      <div class="stack-inner">
+        <div class="card-item">
+          <img src="print/side-1-it-development.svg" alt="Stack view IT side"/>
+        </div>
+        <div class="card-item">
+          <img src="print/side-2-interior-design.svg" alt="Stack view Interior side"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="qr-heading">
+    <h2 id="qr-heading">WhatsApp QR codes (generated URLs)</h2>
+    <div class="qr-test">
+      <figure>
+        <img src="assets/whatsapp-asif.png" alt="WhatsApp QR Mohd Asif"/>
+        <figcaption>Mohd Asif<br/><a href="https://wa.me/919917639330">wa.me/919917639330</a></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/whatsapp-shalu.png" alt="WhatsApp QR Shalu"/>
+        <figcaption>Shalu<br/><a href="https://wa.me/916396363946">wa.me/916396363946</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="print-note">
+    <strong>Printing:</strong> Export each SVG to PDF at 100% scale (no “fit to page”). Use 300 DPI CMYK if your printer requires it; hide or remove the dashed trim guides layer before final export (guides are marked “Trim (hide in print)”). Submit both sides as separate PDF pages with 3 mm bleed. Logo geometry and colors match <code>public/logo-white.svg</code> / <code>public/logo.svg</code>.
+  </div>
+</body>
+</html>

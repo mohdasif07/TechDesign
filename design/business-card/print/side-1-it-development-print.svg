@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="95mm" height="57mm" viewBox="0 0 95 57">
+  <title>ARQVEXA — IT Development (Side 1)</title>
+  <defs>
+    <linearGradient id="it-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0C1638"/>
+    </linearGradient>
+  </defs>
+  <rect width="95" height="57" fill="url(#it-bg)"/>
+  <rect x="3" y="3" width="89" height="51" fill="none"/>
+  
+  <image href="data:image/svg+xml;charset=utf-8,%3Csvg%20width%3D%22640%22%20height%3D%22140%22%20viewBox%3D%220%200%20640%20140%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20role%3D%22img%22%20aria-label%3D%22Arqvexa%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22hw-bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23050816%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230C1638%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22hw-accent%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2300D9FF%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237C3AED%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%0A%20%20%3Crect%20x%3D%220%22%20y%3D%2210%22%20width%3D%22120%22%20height%3D%22120%22%20rx%3D%2228%22%20fill%3D%22url%28%23hw-bg%29%22%2F%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23F7F7F2%22%20stroke-width%3D%225.5%22%20stroke-linecap%3D%22square%22%20stroke-linejoin%3D%22miter%22%20transform%3D%22translate%2810%2020%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M24%2088%20L50%2018%20L76%2088%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M34%2056%20H66%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M31%2030%20L69%2078%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M69%2030%20L31%2078%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%2260%22%20cy%3D%2238%22%20r%3D%223.5%22%20fill%3D%22url%28%23hw-accent%29%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2260%22%20cy%3D%2276%22%20r%3D%222.4%22%20fill%3D%22%2300D9FF%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2244%22%20cy%3D%2276%22%20r%3D%222%22%20fill%3D%22%2300D9FF%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2276%22%20cy%3D%2276%22%20r%3D%222%22%20fill%3D%22%237C3AED%22%2F%3E%0A%0A%20%20%3Ctext%20x%3D%22148%22%20y%3D%2278%22%0A%20%20%20%20%20%20%20%20font-family%3D%22%27Plus%20Jakarta%20Sans%27%2C%20%27Segoe%20UI%27%2C%20system-ui%2C%20sans-serif%22%0A%20%20%20%20%20%20%20%20font-size%3D%2252%22%20font-weight%3D%22700%22%0A%20%20%20%20%20%20%20%20fill%3D%22%23F7F7F2%22%20letter-spacing%3D%220.14em%22%3EARQVEXA%3C%2Ftext%3E%0A%3C%2Fsvg%3E%0A" x="16.5" y="5.5" width="62" height="13.5" preserveAspectRatio="xMidYMid meet"/>
+  <text x="47.5" y="21.2" text-anchor="middle"
+        font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif"
+        font-size="1.55" font-weight="600" fill="#00D9FF" letter-spacing="0.06em">Interior Design and Technologies</text>
+  <line x1="9" y1="22.4" x2="86" y2="22.4"
+        stroke="#00D9FF" stroke-width="0.12" opacity="0.45"/>
+
+  <text x="7" y="17.2" font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+        font-size="1.65" font-weight="600" fill="#00D9FF" letter-spacing="0.14em">IT DEVELOPMENT</text>
+  <circle cx="7.5" cy="18.55" r="0.35" fill="#00D9FF"/>
+<text x="8.8" y="19.0" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="2.05" fill="#E8ECF4">Web Development</text>
+<circle cx="7.5" cy="21.650000000000002" r="0.35" fill="#00D9FF"/>
+<text x="8.8" y="22.1" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="2.05" fill="#E8ECF4">Mobile App Development</text>
+<circle cx="7.5" cy="24.75" r="0.35" fill="#00D9FF"/>
+<text x="8.8" y="25.2" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="2.05" fill="#E8ECF4">AI Development &amp; Automation</text>
+<circle cx="7.5" cy="27.85" r="0.35" fill="#00D9FF"/>
+<text x="8.8" y="28.3" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="2.05" fill="#E8ECF4">IT Support &amp; Consulting</text>
+  
+  <text x="7" y="32" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="2.55" font-weight="700" fill="#FFFFFF">Mohd Asif</text>
+  <text x="7" y="35.2" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="1.85" fill="#00D9FF">Founder | IT Development</text>
+  <text x="7" y="38.4" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="1.75" fill="#A7ADBD">Phone/WhatsApp: +91 99176 39330</text>
+  <text x="7" y="41.2" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="1.55" fill="#A7ADBD">Website: https://arqvexa.in/</text>
+  <text x="7" y="43.8" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="1.45" fill="#6B7289">IT: https://arqvexa.in/it-development</text>
+
+  
+  <rect x="70.4" y="32.4" width="17.2" height="19.4" rx="0.6"
+        fill="#FFFFFF" opacity="0.98"/>
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAVwAAAFcAQAAAACsbTuBAAAB20lEQVR4nO2bO3LDMAxEdzPqoRv4/sfSDcgTbAqQFOWkSAoxmAgsbMl4xRYYgPiYwo9P/fg5CySccML/GeY4O/zVbdzfTIE0J7wINvkBQFJlsk+mWJoTXgWPoAEAJo8Y7iSTKZbmhFfDJpKo/GMZCceDdVAFkmBfK5igmhO+B978680PaEUArVxNQTQnvAbeAMwZhCaa2B3jmlyCaE54DbzhLWhUqvuD3uNJEM0Jr4NHhcId7ZpRqaO3NSp7xyOQ5oTvh1vcoBV6oKg8b6FWMqc8GIYkL0xay8sEm56dKYBJJYjmhNfAaH3PguYh/QwPGSVt+sYDYb9X8KXzgrF3u82NjkCaE74fhs9KRtBozmDCNd1IGTceCffI4EFDpbU1vDxpn/v9MhIOCXsS0UEftI24AUAFfOUc9oFw75nXHXWHie2VAvzZ26S6V0bCAeFLbTICxbh1tAql1TJBNCe8Dp6Xu0bd6ufSMo2kOeH74Q0AfKw2ksgYtE3zlMwpj4XP5S5PJQd1cExScu/rkfD29SfNMxRf4aiElTCaE14Df+Mb9HbHaIee9UsQzQkvhc9ZW6X3zH2dGJV8dVMwzQnfDH+39zWuoFZoQmWPIEE0J7wGZv7nMeGEE/4l/AkLMfn6uooKsgAAAABJRU5ErkJggg==" x="71" y="33" width="16" height="16"/>
+  <text x="79.0" y="51.1" text-anchor="middle"
+        font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="1.45" font-weight="600"
+        fill="#00D9FF">Scan · WhatsApp</text>
+
+  
+</svg>

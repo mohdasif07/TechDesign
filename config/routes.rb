@@ -16,6 +16,13 @@ Rails.application.routes.draw do
   get "it-development/tools/website-cost-calculator", to: "tools#website_cost_calculator", as: :website_cost_calculator
   get "it-development/tools/project-recommender", to: "tools#project_recommender", as: :project_recommender
 
+  # Industry + city pages (e.g. medical store website in Budaun) — before generic city route
+  get "web-development/:city/:industry", to: "local_industries#show", as: :web_local_industry,
+      constraints: {
+        city: Regexp.union(LocationPage::CITY_SLUGS),
+        industry: Regexp.union(LocalIndustryPage::INDUSTRY_SLUGS)
+      }
+
   # City landing pages under /web-development/:city (includes Noida)
   get "web-development/:city", to: "locations#web", as: :web_location,
       constraints: { city: Regexp.union(LocationPage::CITY_SLUGS) }
